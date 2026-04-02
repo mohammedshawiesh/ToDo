@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>مدير المهام الذكي</title>
+<link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<h1>مدير المهام الذكي</h1>
+
+<div class="top-bar">
+    <button id="deleteAll">حذف الكل</button>
+
+    <button id="addBtn">إضافة مهمة</button>
+
+    <select id="priority">
+        <option value="low">أولوية منخفضة</option>
+        <option value="medium">أولوية متوسطة</option>
+        <option value="high">أولوية قصوى</option>
+    </select>
+
+    <input type="text" id="taskInput" placeholder="ما هي المهمة القادمة؟">
+</div>
+
+<div class="container">
+
+    <div class="column">
+        <h2>المهام (To Do) <span id="todoCount">0</span></h2>
+        <div id="todo"></div>
+    </div>
+
+    <div class="column">
+        <h2>قيد العمل (Doing) <span id="doingCount">0</span></h2>
+        <div id="doing"></div>
+    </div>
+
+    <div class="column">
+        <h2>منتهية (Done) <span id="doneCount">0</span></h2>
+        <div id="done"></div>
+    </div>
+
+</div>
+
+<script src="./cc.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+/* إعدادات عامة */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0b67a1, #ade0fc);
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* العنوان */
+h1 {
+    margin-top: 30px;
+    color: #5a4fcf;
+}
+
+/* الشريط العلوي */
+.top-bar {
+    background: #fff;
+    width: 80%;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* الإدخال */
+.top-bar input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    width: 250px;
+}
+
+.top-bar select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* الأزرار */
+#addBtn {
+    background: linear-gradient(to right, #5a4fcf, #6c63ff);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    opacity: 0.8;
+}
+
+#deleteAll {
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#deleteAll:hover {
+    opacity: 0.8;
+}
+
+/* الأعمدة */
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px;
+    gap: 20px;
+}
+
+/* كل عمود */
+.column {
+    width: 30%;
+    padding: 15px;
+    border-radius: 20px;
+    min-height: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ألوان الأعمدة */
+.column:nth-child(1) {
+    background: #f1f1f1;
+}
+
+.column:nth-child(2) {
+    background: #f5e9c6;
+}
+
+.column:nth-child(3) {
+    background: #d4edda;
+}
+
+/* العنوان داخل العمود */
+.column h2 {
+    margin-bottom: 10px;
+}
+
+/* عداد */
+.column span {
+    background: #ccc;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* المهمة */
+.task {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: right;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* أزرار داخل المهمة */
+.task button {
+    margin-top: 5px;
+    margin-left: 5px;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* زر بدء */
+.move {
+    background: orange;
+    color: white;
+}
+
+/* زر تم */
+.done {
+    background: green;
+    color: white;
+}
+
+/* زر حذف */
+.delete {
+    background: red;
+    color: white;
+}
+
+/* 🎨 ألوان الأولوية */
+.low {
+    border-left: 6px solid gold;
+    background: #fff9db;
+}
+
+.medium {
+    border-left: 6px solid green;
+    background: #e6ffed;
+}
+
+.high {
+    border-left: 6px solid red;
+    background: #ffe6e6;
+}
+
+/* ✨ تأثيرات */
+.task:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
